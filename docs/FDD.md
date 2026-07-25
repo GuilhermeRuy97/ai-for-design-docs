@@ -207,7 +207,7 @@ Creates a registration and returns the generated secret **once** (`[09:31] Marco
   "url": "https://hooks.atlas-commercial.com/oms/orders",
   "subscribedStatuses": ["SHIPPED", "DELIVERED"],
   "active": true,
-  "secret": "whsec_9f2b7c1a55d13f1c8a905f2b4a419a0e",
+  "secret": "<64-char hex secret, returned once>",
   "createdAt": "2026-07-25T14:02:11.482Z"
 }
 ```
@@ -278,7 +278,7 @@ Issues a new secret; the previous one stays valid for **24 hours** so the custom
 ```json
 {
   "id": "9b7d4e21-6c33-4f8a-bb10-7e0a9d3c4f55",
-  "secret": "whsec_4a419a0e2f2b7c1a55d13f1c8a905f2b",
+  "secret": "<new 64-char hex secret, returned once>",
   "previousSecretExpiresAt": "2026-07-26T15:22:03.771Z"
 }
 ```
