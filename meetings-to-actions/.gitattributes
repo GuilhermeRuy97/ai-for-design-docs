@@ -1,0 +1,7 @@
+# Shell scripts must keep LF endings. A CRLF shebang line fails with
+# "bad interpreter: /usr/bin/env bash^M" and \r poisons every regex match.
+*.sh text eol=lf
+
+# Keep the verification fixtures byte-stable across platforms — the selftest
+# oracle compares script output against expected.txt literally.
+scripts/fixtures/* text eol=lf

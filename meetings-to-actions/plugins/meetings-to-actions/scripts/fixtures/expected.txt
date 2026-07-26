@@ -1,0 +1,23 @@
+verify-citations 1.0.0 (contract v1) [IMPL]
+transcript: transcript.md  (3 speakers, 4 turns)
+root:       <fixtures>
+docs:       3 file(s)
+checks:     citations, paths, links, stats
+
+FAIL  citations  doc.md:5                  [10:02] Ana        spoke at 10:02: Carla
+FAIL  citations  doc.md:6                  [10:59] Ana        no turn at 10:59
+WARN  citations  doc.md:7                  [10:01]            bare timestamp, no speaker
+FAIL  citations  doc.md:8                  [10:00] BRUNO      spoke at 10:00: Ana, Bruno
+FAIL  paths      doc.md:14                 sub/ghost.ts       not found under root or alongside doc
+FAIL  links      doc.md:23                 nope.md            target does not resolve
+FAIL  stats      tracker.md:14             Total rows         declared 7, actual 4
+
+check      checked  fail  warn
+citations       11     3     1
+paths            7     1     0
+links            2     1     0
+stats            4     1     0
+
+new-file declarations: 2  (planned/entry.ts, planned/mod/)
+stats: SKIP on 2 document(s) with no self-reported count
+RESULT: FAIL  (6 failure(s), 1 warning(s))

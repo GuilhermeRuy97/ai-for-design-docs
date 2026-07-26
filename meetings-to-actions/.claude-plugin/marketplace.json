@@ -1,0 +1,16 @@
+{
+  "name": "ruy-claude-marketplace",
+  "owner": {
+    "name": "Guilherme Ruy"
+  },
+  "description": "Plugins for turning meeting transcripts into verified, traceable technical documentation",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "meetings-to-actions",
+      "description": "Turn a meeting transcript into classified decisions, action items, and verified design documents with full traceability",
+      "source": "./plugins/meetings-to-actions",
+      "version": "1.0.0"
+    }
+  ]
+}

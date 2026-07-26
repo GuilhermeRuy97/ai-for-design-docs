@@ -1,0 +1,16 @@
+{
+  "name": "meetings-to-actions",
+  "description": "Turn a meeting transcript into classified decisions, action items, and verified design documents with full traceability",
+  "version": "1.0.0",
+  "author": {
+    "name": "Guilherme Ruy"
+  },
+  "keywords": [
+    "meetings",
+    "transcript",
+    "documentation",
+    "adr",
+    "traceability",
+    "verification"
+  ]
+}
