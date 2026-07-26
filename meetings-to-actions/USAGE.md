@@ -201,3 +201,9 @@ JSON is used for the diff because the text banner deliberately names the impleme
 | `stats: SKIP` on most documents | Only the tracker asserts counts about itself | Expected, not a problem |
 | Verification passes but a document is wrong | The blind spots | See the README - an undebated alternative passes every check |
 | Agent name collision with another plugin | `subagent_type` resolves by bare name | Rename the agent in `agents/` and its command references |
+
+# Note
+
+Plugin registration is interactive, so we need to run the commands in the terminal.
+! /plugin marketplace add C:\GitHub\GuilhermeRuy97\ai-for-design-docs\meetings-to-actions
+! /plugin install meetings-to-actions@ruy-claude-marketplace
